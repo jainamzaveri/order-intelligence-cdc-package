@@ -1,0 +1,11 @@
+jupyterlab
+pandas
+sqlalchemy
+psycopg2-binary
+duckdb
+faker
+matplotlib
+dbt-core
+dbt-duckdb
+confluent-kafka
+requests

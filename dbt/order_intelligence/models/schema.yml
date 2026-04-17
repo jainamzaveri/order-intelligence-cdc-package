@@ -1,0 +1,13 @@
+version: 2
+
+models:
+  - name: orders_summary
+    columns:
+      - name: status
+        tests:
+          - not_null
+  - name: top_customers
+    columns:
+      - name: customer_name
+        tests:
+          - not_null

@@ -1,0 +1,12 @@
+1) pip install -r requirements.txt
+2) docker compose up -d
+3) jupyter lab
+4) run notebooks/01_order_intelligence_cdc.ipynb from top to bottom until the markdown says stop
+5) python connector/register_connector.py
+6) python consumer/consumer.py
+7) go back to the notebook and run the CDC event cells
+8) cd dbt/order_intelligence
+9) dbt debug --profiles-dir .
+10) dbt run --profiles-dir .
+11) dbt test --profiles-dir .
+12) go back to the notebook and run the final dbt check cells
